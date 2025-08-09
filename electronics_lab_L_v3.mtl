@@ -1,0 +1,48 @@
+
+newmtl wood_top
+Ka 0.2 0.15 0.1
+Kd 0.62 0.47 0.33
+Ks 0.05 0.05 0.05
+Ns 40
+
+newmtl metal_grey
+Ka 0.1 0.1 0.1
+Kd 0.6 0.6 0.6
+Ks 0.2 0.2 0.2
+Ns 80
+
+newmtl esd_green
+Ka 0.05 0.15 0.05
+Kd 0.15 0.55 0.25
+Ks 0.05 0.1 0.05
+Ns 20
+
+newmtl drawer_front
+Ka 0.12 0.12 0.12
+Kd 0.88 0.88 0.88
+Ks 0.05 0.05 0.05
+Ns 20
+
+newmtl instrument_blue
+Ka 0.05 0.07 0.1
+Kd 0.25 0.35 0.6
+Ks 0.2 0.2 0.25
+Ns 60
+
+newmtl light_white
+Ka 0.9 0.9 0.9
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+Ns 5
+
+newmtl pegboard_brown
+Ka 0.18 0.12 0.08
+Kd 0.35 0.25 0.18
+Ks 0.02 0.02 0.02
+Ns 10
+
+newmtl bin_red
+Ka 0.1 0.02 0.02
+Kd 0.7 0.1 0.1
+Ks 0.1 0.05 0.05
+Ns 20
